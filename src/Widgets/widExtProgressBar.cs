@@ -190,7 +190,7 @@ namespace OLKI.Toolbox.Widgets
         /// </summary>
         [Category("ProgressBar Extension")]
         [DisplayName("Decimal Digits")]
-        [DefaultValue(2)]
+        [DefaultValue((uint)2)]
         [Description("Decimal Digits to show for values")]
         public uint DecimalDigits { get; set; } = 2;
 
@@ -246,7 +246,7 @@ namespace OLKI.Toolbox.Widgets
         /// </summary>
         [Category("ProgressBar Extension")]
         [DisplayName("Maximum Value")]
-        [DefaultValue(0)]
+        [DefaultValue((long)0)]
         [Description("Maximum Value of the progress. NULL will be converted to -1")]
         public long? MaxValue
         {
@@ -356,7 +356,7 @@ namespace OLKI.Toolbox.Widgets
         /// </summary>
         [Category("ProgressBar Extension")]
         [DisplayName("Value")]
-        [DefaultValue(-1)]
+        [DefaultValue((long)-1)]
         [Description("Actual Value of the progress. Set to -1 to blank percentage and numeric TextBox. NULL will be converted to -1")]
         public long? Value
         {
