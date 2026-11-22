@@ -160,6 +160,9 @@
     <Compile Include="src\Widgets\Invoke\clsProgressBarInv.cs" />
     <Compile Include="src\Widgets\Invoke\clsTabPageInv.cs" />
     <Compile Include="src\Widgets\Invoke\clsTextBoxInv.cs" />
+    <Compile Include="src\Widgets\vidExtComboBox.cs">
+      <SubType>Component</SubType>
+    </Compile>
     <Compile Include="src\Widgets\widDateInputAndValidator.cs">
       <SubType>Component</SubType>
     </Compile>
