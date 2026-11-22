@@ -5,7 +5,7 @@
  * License:        LGPL
  * 
  * Desctiption:
- * An extended ComboBox that supports multi search and auto drop down width
+ * An extended ComboBox that supports multi search and auto drop down width. Only works if DropDownStyle is DropDownList.
  * 
  * 
  * This program is free software; you can redistribute it and/or modify
@@ -29,7 +29,7 @@ using System.Windows.Forms;
 namespace OLKI.Toolbox.Widgets
 {
     /// <summary>
-    /// An extended ComboBox that supports multi search and auto drop down width
+    /// An extended ComboBox that supports multi search and auto drop down width. Only works if DropDownStyle is DropDownList.
     /// </summary>
     public class ExtComboBox : ComboBox
     {
@@ -47,18 +47,24 @@ namespace OLKI.Toolbox.Widgets
 
         #region Properties
         /// <summary>
-        /// Get or set wait time, to add char to multi search Text. 0 for no multi search.
+        /// Get or set wait time, to add char to multi search Text. 0 for no multi search. Only works if DropDownStyle is DropDownList.
         /// </summary>
         [Category("Extendet")]
         [DefaultValue(500)]
         [DisplayName("Multi Search Time")]
-        [Description("Wait time, to add char to multi search Text. 0 for no multi search.")]
+        [Description("Wait time, to add char to multi search Text. 0 for no multi search. Only works if DropDownStyle is DropDownList.")]
         public int MultiSearchTimeout { get; set; } = 500;
         #endregion
 
         #region Methods 
         protected override void OnKeyPress(KeyPressEventArgs e)
         {
+            if(this.DropDownStyle != ComboBoxStyle.DropDownList)
+            {
+                base.OnKeyPress(e);
+                return;
+            }
+            
             // Only consider normal characters
             if (char.IsControl(e.KeyChar)) return;
 
