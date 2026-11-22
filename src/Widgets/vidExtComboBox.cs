@@ -59,12 +59,12 @@ namespace OLKI.Toolbox.Widgets
         #region Methods 
         protected override void OnKeyPress(KeyPressEventArgs e)
         {
-            if(this.DropDownStyle != ComboBoxStyle.DropDownList)
+            if (this.DropDownStyle != ComboBoxStyle.DropDownList)
             {
                 base.OnKeyPress(e);
                 return;
             }
-            
+
             // Only consider normal characters
             if (char.IsControl(e.KeyChar)) return;
 
@@ -94,11 +94,36 @@ namespace OLKI.Toolbox.Widgets
         }
 
         /// <summary>
+        /// Set the selected intex of the ComboBox to the first Index, if the ComboBox has Items
+        /// </summary>
+        public void SetToFirstIndex()
+        {
+            Tools.ComboBox.SetToFirstIndex(this);
+        }
+
+        /// <summary>
+        /// Set the selected intex of the ComboBox to the defined Index, if the ComboBox has the Index
+        /// </summary>
+        /// <param name="index">Index to set</param>
+        public void SetToIndex(int index)
+        {
+            Tools.ComboBox.SetToIndex(this, index);
+        }
+
+        /// <summary>
+        /// Set the selected intex of the ComboBox to the lst Item, if the ComboBox has Items
+        /// </summary>
+        public void SetToLastIndex()
+        {
+            Tools.ComboBox.SetToLastIndex(this);
+        }
+
+        /// <summary>
         /// Calculates the optimal DropDownWidth of the ComboBox to show the full drop down text an avoid cotting it of, because it is loonger than the DropDownWidth
         /// </summary>
         public void SetAutoDropDownWidth()
         {
-            OLKI.Toolbox.Widgets.Tools.ComboBox.AutoDropDownWidth(this);
+            Tools.ComboBox.AutoDropDownWidth(this);
         }
         #endregion
     }
