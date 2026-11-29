@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -161,10 +161,10 @@
     <Compile Include="src\Widgets\Invoke\clsTabPageInv.cs" />
     <Compile Include="src\Widgets\Invoke\clsTextBoxInv.cs" />
     <Compile Include="src\Widgets\vidExtComboBox.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widDateInputAndValidator.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widDateInputAndValidator.Striingtable.Designer.cs">
       <AutoGen>True</AutoGen>
@@ -172,13 +172,13 @@
       <DependentUpon>widDateInputAndValidator.Striingtable.resx</DependentUpon>
     </Compile>
     <Compile Include="src\Widgets\widNumericTextBox.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widPictrueBoxCrop.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widPictrueBoxCropSimple.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widExtProgressBar.cs">
       <SubType>UserControl</SubType>
@@ -187,10 +187,10 @@
       <DependentUpon>widExtProgressBar.cs</DependentUpon>
     </Compile>
     <Compile Include="src\Widgets\widReadOnlyPropertyGrid.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="src\Widgets\widSortListView.cs">
-      <SubType>Component</SubType>
+      <SubType>UserControl</SubType>
     </Compile>
   </ItemGroup>
   <ItemGroup>
