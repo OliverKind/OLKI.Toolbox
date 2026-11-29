@@ -10,7 +10,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("OLKI-Software")]
 [assembly: AssemblyProduct("OLKI.Toolbox")]
-[assembly: AssemblyCopyright("Copyright ©  2024 - Oliver Kind")]
+[assembly: AssemblyCopyright("Copyright ©  2026 - Oliver Kind")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -32,5 +32,5 @@ using System.Runtime.InteropServices;
 // Sie können alle Werte angeben oder Standardwerte für die Build- und Revisionsnummern verwenden,
 // indem Sie "*" wie unten gezeigt eingeben:
 // [assembly: AssemblyVersion("1.0.*")]
-[assembly: AssemblyVersion("6.3.1.25")]
-[assembly: AssemblyFileVersion("6.3.1.25")]
+[assembly: AssemblyVersion("6.4.0.26")]
+[assembly: AssemblyFileVersion("6.4.0.26")]
